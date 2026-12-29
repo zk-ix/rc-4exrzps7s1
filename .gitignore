@@ -1,0 +1,7 @@
+*
+!.gitignore
+!prepare.mjs
+!.github/
+!.github/workflows/
+!.github/workflows/preview.yml
+
